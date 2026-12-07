@@ -33,7 +33,7 @@ and registers what it finds.
 
 ## Install
 
-From a git remote (once one is set up for this repo):
+From your git remote:
 
 ```bash
 opencode plugin add git+ssh://git@<host>/<you>/opencode-obleth-provider.git
@@ -73,8 +73,8 @@ For local development, use the checkout path instead of a URL:
 Instead of `options`, export `OBLETH_BASE_URL` and `OBLETH_API_KEY` and omit
 `options` entirely; the plugin reads them as fallbacks. Explicit env
 references like `{env:VAR}` are not expanded inside plugin options; do not
-commit keys into the config file. For a server (not a desktop app), the
-environment of the opencode process is what counts.
+commit keys into the config file. On a server, the plugin reads the
+environment of the opencode process.
 
 Once installed, `/obleth-refresh` in a session forces an immediate registry
 fetch. New sessions refresh automatically subject to `minRefreshSeconds`.
