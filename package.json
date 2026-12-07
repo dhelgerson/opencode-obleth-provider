@@ -1,0 +1,18 @@
+{
+  "name": "opencode-obleth-provider",
+  "version": "0.1.0",
+  "description": "Discover models from an obleth gateway registry and register them as an opencode provider",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": [
+    "index.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  }
+}
